@@ -1,0 +1,8 @@
+*.exe
+*.mp3
+*.jpg
+*.jpeg
+*.png
+__pycache__/
+*.pyc
+=2.0
